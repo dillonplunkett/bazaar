@@ -20,7 +20,7 @@ _Bazaar_ lets you run online auction drafts (as in fantasy sports). It is primar
 ## Getting Started
 
 ### Prerequisites
-- Python 3.6+
+- Python 3.9+
 ### Installation
 1. Navigate to the project directory. Then run the following commands to create a virtual environment with the necessary packages.
 ```
